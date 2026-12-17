@@ -19,6 +19,7 @@
 		<DownloadSize>0</DownloadSize>
 		<Source>jared.levy@hcl-software.com</Source>
 		<SourceID>Use this content at your own risk.  This is not content provide by HCL Software or the BigFix team.</SourceID>
+		<SourceReleaseDate>2020-01-01</SourceReleaseDate>
 		<SourceSeverity></SourceSeverity>
 		<CVENames></CVENames>
 		<SANSID></SANSID>
